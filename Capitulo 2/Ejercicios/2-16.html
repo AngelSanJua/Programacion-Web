@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<!--2.16.html -->
+
+<html>
+    <head>
+        <meta charset = "utf-8">
+        <title>Ejercicio 2.16 - Retroalimentacion de visita al campus</title>
+    </head>
+    <body>
+        <h1>Ejercicios de Autoevaluacion</h1>
+        <h2>Ejercicio 2.16</h2>
+        <h3>Formulario de retroalimentación para futuros estudiantes universitarios</h3>
+        <p><strong>Universidad Local - Por favor, ayúdenos a mejorar llenando este formulario sobre su visita al campus.</strong></p>
+
+        <form method = "post" action = "http://www.deitel.com">
+            <p>
+                <label>Nombre completo:
+                    <input name = "nombre" type = "text" size = "40" maxlength = "60">
+                </label>
+            </p>
+
+            <p>
+                <label>Correo electrónico:
+                    <input name = "correo" type = "text" size = "40" maxlength = "60">
+                </label>
+            </p>
+
+            <p>
+                <strong>¿Qué fue lo que más le gustó del campus?</strong> (seleccione todas las opciones que apliquen):<br>
+                <label><input name = "gustos" type = "checkbox" value = "campus"> Campus en general</label>
+                <label><input name = "gustos" type = "checkbox" value = "estudiantes"> Estudiantes</label>
+                <label><input name = "gustos" type = "checkbox" value = "ubicacion"> Ubicación</label>
+                <label><input name = "gustos" type = "checkbox" value = "ambiente"> Ambiente</label>
+                <label><input name = "gustos" type = "checkbox" value = "dormitorios"> Dormitorios</label>
+                <label><input name = "gustos" type = "checkbox" value = "deportes"> Deportes</label>
+            </p>
+
+            <p>
+                <strong>¿Cómo se enteró de nuestra universidad?</strong> (seleccione una sola opción):<br>
+                <label><input name = "como" type = "radio" value = "amigos" checked> Amigos</label>
+                <label><input name = "como" type = "radio" value = "television"> Televisión</label>
+                <label><input name = "como" type = "radio" value = "internet"> Internet</label>
+                <label><input name = "como" type = "radio" value = "otro"> Otro</label>
+            </p>
+
+            <p>
+                <label><strong>Comentarios adicionales:</strong><br>
+                    <textarea name = "comentarios" rows = "6" cols = "50">Escriba aquí sus comentarios, sugerencias o preguntas...</textarea>
+                </label>
+            </p>
+
+            <p>
+                <input type = "submit" value = "Enviar formulario">
+                <input type = "reset" value = "Restablecer formulario">
+            </p>
+        </form>
+
+        <hr>
+        <p>
+            <a href = "../index.html">← Ir al Indice principal</a>
+            &nbsp;|&nbsp;
+            <a href = "indexejercicio.html">↑ Ir al Indice de ejercicios</a>
+        </p>
+    </body>
+</html>

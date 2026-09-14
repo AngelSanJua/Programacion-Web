@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+
+<!--Fig2.15: formulario2.html-->
+<!--Formulario que usa una variedad de componentes-->
+
+<html>
+    <head>
+        <meta charset = "utf-8">
+        <title>Formularios 2</title>
+    </head>
+
+    <body>
+        <h1>Formulario de retroalimentacion</h1>
+        <p>Llene este formulario para ayuidarnos a mejorar nuestro sitio</p>
+
+        <form method = "post" action = "http://www.deitel.com">
+            <input type = "hidden" name = "destinatario" value = "deitel@deitel.com">
+            <input type = "hidden" name = "asunto" value = "Formulario de Retoralimentacion">
+            <input type = "hidden" name = "redirigir" value = "principal.html">
+
+            <p><label>Nombre:
+                <input name = "nombre" type = "text" size = "25" maxlength = "30">
+               </label>
+            </p>
+            <p><label>Comentarios:<br>
+                <textarea name = "comentarios" rows = "4" cols = "36">Escriba aqui los comentarios</textarea>
+            </label>
+            </p>
+            <p>
+                <strong>Cosas que le gustaron:</strong></br>
+
+                <label>Diseño del sitio
+                    <input name = "cosasgustaron" type = "checkbox" value = "Diseño"></label>
+                <label>Vinculos
+                    <input name ="cosasgustaron" type = "checkbox" value = "Vinculos">
+                </label>
+                <lable>Facilidad de uso
+                    <input name ="cosasgustaron" type = "checkbox" value = "Facilidad">
+                </lable>
+                <label>Imagenes
+                    <input name ="cosasgustaron" type = "checkbox" value = "Imagenes">
+                </label>
+                <label>Codigo fuente
+                    <input name ="cosasgustaron" type = "checkbox" value = "Codigo">
+                </label>
+            </p>
+
+            <p>
+                <strong>Como llegamos a nuestros sitio:</strong><br>
+
+                <label>Motode busqueda
+                    <input name = "comsitio" type = "radio" value = "Motor busqueda" checked>
+                </label>
+                <label>Vinculos desde otro sitio
+                    <input name = "comsitio" type = "radio" value = "Vinculo">
+                </label>
+                <label>Sitio web Deitel.com
+                    <input name = "comsitio" type = "radio" value = "Deitel.com">
+                </label>
+                <label>Referencia en un libro
+                    <input name = "comsitio" type = "radio" value = "Libro">
+                </label>
+                <label>Otro
+                    <input name = "comsitio" type = "radio" value = "Otro">
+                </label>
+            </p>
+
+            <p>
+                <label>califique nuestro sitio:
+
+                    <select name = "calificacion">
+                        <option selected>Sorprendente</option>
+                        <option>10</option>
+                        <option>9</option>
+                        <option>8</option>
+                        <option>7</option>
+                        <option>6</option>
+                        <option>5</option>
+                        <option>4</option>
+                        <option>3</option>
+                        <option>2</option>
+                        <option>1</option>
+                        <option>Malo</option>
+                    </select>
+                </label>
+            </p>
+
+            <p>
+                <input type = "submit" value = "Enviar">
+                <input type = "reset" value = "Borrar">
+            </p>
+        </form>
+      <hr>
+      <p>
+         <a href = "../index.html">← Ir al Indice principal</a>
+         &nbsp;|&nbsp;
+         <a href = "indexejemplo.html">↑ Ir al Indice de ejemplos</a>
+      </p>
+    </body>
+</html>
